@@ -46,6 +46,22 @@ TiFi is a personal finance management application built using Python and Streaml
    streamlit run main.py
    ```
 
+
+## 📸 Project Screenshots
+
+### 1. TiFi Dashboard
+![Dashboard](dashboard.png)
+
+### 2. Expense History
+![Expense History](expense%20history.png)
+
+### 3. Spending Analytics
+![Analytics](analytics.png)
+
+### 4. Manage Expenses
+![Manage Expenses](manage%20expense.png)
+
+
 ## 👩‍💻 Developer
 
 **Nagma Tai**
